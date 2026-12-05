@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-05",
+  "title": "Cyber security briefing — 5 December 2026",
+  "summary": "This week: AI‑driven cyberattack warnings for Haryana government, senior‑citizen fraud awareness drives, and a spate of online scams costing seniors and others millions.",
+  "published": true,
+  "generated": "ai-assisted",
+  "stories": [
+    {
+      "headline": "Haryana: State government departments warned against AI-driven cyberattacks",
+      "source": "The Tribune India",
+      "url": "https://www.tribuneindia.com/news/haryana/haryana-state-government-departments-warned-against-ai-driven-cyberattacks",
+      "publishedAt": "2026-12-04 19:30:16",
+      "take": "The advisory shows that AI tools can be used to manipulate government payment systems, leading to large financial losses, so departments must tighten controls and regularly reconcile transactions to protect public funds.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "South Goa police, cyber cell on awareness drive to protect senior citizens from online fraud",
+      "source": "The Times Of India",
+      "url": "https://timesofindia.indiatimes.com/city/goa/south-goa-police-cyber-cell-on-awareness-drive-to-protect-senior-citizens-from-online-fraud/articleshow/136464296.cms",
+      "publishedAt": "2026-12-04 18:58:53",
+      "take": "The police are running an awareness campaign to teach senior citizens how to recognise and avoid online fraud, a growing threat as dozens of new cybercrime cases are reported daily.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Police refund money to cyber crime victims",
+      "source": "The Times Of India",
+      "url": "https://timesofindia.indiatimes.com/city/allahabad/police-refund-money-to-cyber-crime-victims/articleshow/136462310.cms",
+      "publishedAt": "2026-12-04 17:44:29",
+      "take": "Prompt reporting of UPI fraud can lead to recovery of lost money, underscoring the need to contact police or the cybercrime helpline immediately after a digital transaction scam.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Two senior citizens lose Rs 25 lakh in separate online frauds in Raipur",
+      "source": "The Times Of India",
+      "url": "https://timesofindia.indiatimes.com/city/raipur/two-senior-citizens-lose-rs-25-lakh-in-separate-online-frauds-in-raipur/articleshow/136460991.cms",
+      "publishedAt": "2026-12-04 17:03:26",
+      "take": "Elderly people in Raipur were duped through WhatsApp messages promising cheap dry fruit and recovery of old insurance investments, losing over Rs 25 lakh in total. The incidents highlight how online scams can target seniors via messaging apps, leading to large financial losses.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "After Rs 100-crore Panchayats dept fraud, Haryana issues advisory on AI-driven cyberattacks",
+      "source": "The Tribune India",
+      "url": "https://www.tribuneindia.com/news/haryana/after-rs-100-crore-panchayats-dept-fraud-haryana-issues-advisory-on-ai-driven-cyberattacks",
+      "publishedAt": "2026-12-04 16:00:15",
+      "take": "The advisory warns that attackers are using AI‑driven tools to tamper with approval and payment workflows, enabling large unauthorised transfers. This shows that sophisticated cyber techniques can compromise government financial systems, putting public funds at risk.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Two residents lose Rs 5 lakh to cyber fraudsters",
+      "source": "The Times Of India",
+      "url": "https://timesofindia.indiatimes.com/city/trichy/two-residents-lose-rs-5-lakh-to-cyber-fraudsters/articleshow/136459063.cms",
+      "publishedAt": "2026-12-04 15:33:20",
+      "take": "The incidents show how clicking suspicious ads or installing unsolicited apps can lead to personal data theft and unauthorized bank withdrawals, putting ordinary users’ savings at risk.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Mumbai police arrest man from Pune in Rs 13 lakh rental housing scam",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-police-arrest-man-from-pune-in-rs-13-lakh-rental-housing-scam/articleshow/136427884.cms",
+      "publishedAt": "2026-12-03T16:38:21Z",
+      "take": "The case shows how fraudsters can use fake social‑media profiles and messaging apps to pose as property owners and steal money from renters, underscoring the need to verify listings and payment requests before transferring funds.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Two Nigerians, one other arrested in India over N16m cyber fraud",
+      "source": "The Punch",
+      "url": "https://punchng.com/two-nigerians-one-other-arrested-in-india-over-n16m-cyber-fraud/",
+      "publishedAt": "2026-12-03T12:41:50Z",
+      "take": "The case shows how fraudsters can use social media to pose as trusted individuals and impersonate officials to extract money, highlighting the risk of similar scams targeting ordinary people.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Ghaziabad consumer forum cites RBI rules, asks SBI to refund Rs 69k lost to cyber fraud",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/noida/ghaziabad-consumer-forum-cites-rbi-rules-asks-sbi-to-refund-rs-69k-lost-to-cyber-fraud/articleshow/136389086.cms",
+      "publishedAt": "2026-12-02T19:02:58Z",
+      "take": "The ruling shows that banks can be held responsible for unauthorized withdrawals and may have to refund victims if they cannot prove the customer’s negligence, giving consumers a clearer path to recover losses from cyber fraud.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "‘Digital arrest’: Fraudsters pose as cops, CBI officials, cheat Ahmedabad diamond worker of ₹10L",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/digital-arrest-fraudsters-pose-as-cops-cbi-officials-cheat-ahmedabad-diamond-worker-of-10l/articleshow/136388285.cms",
+      "publishedAt": "2026-12-02T18:37:06Z",
+      "take": "Fraudsters impersonating police and CBI can trap ordinary citizens in a so‑called ‘digital arrest’, coercing them to reveal personal and financial details and leading to large monetary loss.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    }
+  ]
+}
