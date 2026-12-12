@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-12",
+  "title": "Cyber security briefing — 12 December 2026",
+  "summary": "This week: cyber fraud networks exploiting bank employees and SIM cards, a Telegram‑linked SBI data breach leading to an arrest, and a Supreme Court order speeding up the release of frozen fraud funds.",
+  "published": true,
+  "generated": "ai-assisted",
+  "stories": [
+    {
+      "headline": "Digital cloaks, AI tools and mule accounts used in NBFC cybercrime, say Delhi Police",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/delhi-news/digital-cloaks-ai-tools-and-mule-accounts-used-in-nbfc-cybercrime-say-delhi-police-101797011358119.html",
+      "publishedAt": "2026-12-12 02:03:30"
+    },
+    {
+      "headline": "Arrest of BCA student: How a Telegram trail led Maharashtra police to Kerala in SBI data breach case",
+      "source": "Mathrubhumi English",
+      "url": "https://english.mathrubhumi.com/news/crime/sbi-data-breach-kerala-bca-student-arrest-telegram-trail-omrt5p6y",
+      "publishedAt": "2026-12-12 01:02:21",
+      "take": "A student was arrested for selling stolen State Bank of India customer data that he had obtained and listed on Telegram, showing that personal banking information can be exposed on the dark web and used for fraud.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "61 held in Operation Octopus cyber crackdown",
+      "source": "The Hans India",
+      "url": "https://www.thehansindia.com/news/cities/hyderabad/61-held-in-operation-octopus-cyber-crackdown-1150709",
+      "publishedAt": "2026-12-11 23:27:57",
+      "take": "The crackdown shows that cyber fraud networks often exploit bank employees, fake bank accounts and large numbers of SIM cards to steal money, and police are actively targeting these facilitators. Recovering the stolen funds and arresting those involved highlights the scale of such scams and the need for vigilance when dealing with banking transactions.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Loan app scam alert: 6 red flags to check before applying for an instant loan",
+      "source": "Business News India",
+      "url": "https://www.businesstoday.in/personal-finance/story/loan-app-scam-alert-6-red-flags-to-check-before-applying-for-an-instant-loan-572689-2026-12-12",
+      "publishedAt": "2026-12-11 22:35:02",
+      "take": "Borrowers need to verify that a loan app is linked to a regulated bank or NBFC before sharing personal and financial details, as fake apps can misuse data, impose hidden charges or harass users over repayments.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "53 Nuh agents booked for selling SIMs to cyber thugs",
+      "source": "The Tribune India",
+      "url": "https://www.tribuneindia.com/news/haryana/53-nuh-agents-booked-for-selling-sims-to-cyber-thugs",
+      "publishedAt": "2026-12-11 20:03:29",
+      "take": "The arrest of agents who sold SIMs after bypassing KYC shows how illegally obtained mobile numbers can be used by cybercriminals to perpetrate fraud, increasing the risk of scams targeting ordinary users.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Woman loses Rs 18.5L in online investment scam; two others duped of Rs 8.4L",
+      "source": "The Times Of India",
+      "url": "https://timesofindia.indiatimes.com/city/hubballi/woman-loses-rs-18-5l-in-online-investment-scam-two-others-duped-of-rs-8-4l/articleshow/136663227.cms",
+      "publishedAt": "2026-12-11 19:26:00",
+      "take": "Fraudsters are using fake investment offers and malicious WhatsApp APK files that appear to be traffic challans to trick people into transferring money, resulting in large financial losses.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "675 SIM cards, just 3 phones: 61 held in pan-India cyber fraud racket",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/675-sim-cards-just-3-phones-61-held-in-pan-india-cyber-fraud-racket/articleshow/136660235.cms",
+      "publishedAt": "2026-12-11T15:11:30Z",
+      "take": "The case shows how a small number of phones and hundreds of SIM cards can be used to run a large fraud network that even involved bank employees, highlighting the risk of financial loss from such schemes.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Supreme Court orders banks to release frozen fraud funds within 48 hours or 8% annual interest for delays: Report",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/supreme-court-orders-banks-to-release-frozen-fraud-funds-within-48-hours-or-8-annual-interest-for-delays-report-11796967714069.html",
+      "publishedAt": "2026-12-11T06:58:37Z",
+      "take": "Victims of cyber fraud will receive their money back more quickly, as banks must release frozen funds within two days or pay interest, reducing financial loss and pressure on fraud victims.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "49 held in raids across 8 states in crackdown on cybercrime",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/india/49-held-in-raids-across-8-states-in-crackdown-on-cybercrime/articleshow/136639256.cms",
+      "publishedAt": "2026-12-10T23:59:51Z",
+      "take": "The operation shows that malicious apps disguised as government or popular services can steal bank account details, so installing apps only from trusted sources is essential to protect personal funds.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Two arrested in Deoghar for cyber fraud",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/two-arrested-in-deoghar-for-cyber-fraud/articleshow/136624677.cms",
+      "publishedAt": "2026-12-10T12:54:22Z",
+      "take": "Fraudsters posing as UPI customer‑care agents and distributing fake apps can steal money and gain control of users’ phones, putting ordinary users at risk of financial loss and privacy breach.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    }
+  ]
+}
