@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-19",
+  "title": "Cyber security briefing — 19 December 2026",
+  "summary": "This week: malicious APK scams via social‑media ads, impersonation scams threatening arrest, and everyday businesses being used to launder online fraud proceeds.",
+  "published": true,
+  "generated": "ai-assisted",
+  "stories": [
+    {
+      "headline": "Bengaluru Cyber Police Warn Of Malicious APK Scams Through Social Media Ads",
+      "source": "Asianet Newsable",
+      "url": "https://newsable.asianetnews.com/karnataka-news/bengaluru-cyber-police-warn-of-malicious-apk-scams-through-social-media-ads-articleshow-ng4u7pv",
+      "publishedAt": "2026-12-18 18:32:07",
+      "take": "Fraudulent social media ads that prompt users to download malicious APKs can capture banking details and OTPs, enabling unauthorized financial transactions on their phones.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Gujarat: Singer, musician held in Rs 23.59 lakh investment fraud; supplied bank accounts on commission",
+      "source": "Thehawk",
+      "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-singer-musician-held-in-rs-2359-lakh-investment-fraud-supplied-bank-accounts-on-commission",
+      "publishedAt": "2026-12-18 17:50:30"
+    },
+    {
+      "headline": "Gujarat: Singer and musician held in Rs 23.59 lakh investment fraud, supplied bank accounts on commission",
+      "source": "Lokmat Times",
+      "url": "https://www.lokmattimes.com/national/gujarat-singer-and-musician-held-in-rs-2359-lakh-investment-fraud-supplied-bank-accounts-on-commission-a001-w02/",
+      "publishedAt": "2026-12-18 17:50:10",
+      "take": "The case shows how fraudsters use seemingly legitimate apps and intermediaries to convince people to transfer money to bank accounts that appear trustworthy, only to trap the funds. It underscores the need for caution when investing through unfamiliar platforms and verifying any request to move money to new accounts.",
+      "guide": {
+        "path": "/awareness/safe-digital-banking",
+        "title": "Digital Banking — Safe Banking, Secure India",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Fake chopper booking page dupes Delhi man, three arrested",
+      "source": "The Times Of India",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/fake-chopper-booking-page-dupes-delhi-man-three-arrested/articleshow/136860441.cms",
+      "publishedAt": "2026-12-18 17:49:50",
+      "take": "A fake Instagram page offering helicopter bookings was used to cheat a man of a large sum, showing how online travel offers can be fraudulent and lead to significant financial loss.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Fake accident emergency: Bengaluru businessman loses Rs 1.8 lakh to WhatsApp impersonation scam",
+      "source": "The Times Of India",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/fake-accident-emergency-bengaluru-businessman-loses-rs-1-8-lakh-to-whatsapp-impersonation-scam/articleshow/136860095.cms",
+      "publishedAt": "2026-12-18 17:41:27",
+      "take": "The incident shows how fraudsters can use WhatsApp to pose as trusted contacts and request urgent money, leading victims to transfer funds via UPI or bank accounts without verification. It underscores the need to confirm any financial request through a separate channel before sending money.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "7,184 cybercriminals arrested between Jan and Nov 2026: CM Saini in Haryana assembly",
+      "source": "The Times Of India",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/7184-cybercriminals-arrested-between-jan-and-nov-2026-cm-saini-in-haryana-assembly/articleshow/136859748.cms",
+      "publishedAt": "2026-12-18 17:32:14",
+      "take": "The rise in cybercriminal arrests and higher recovery of fraud losses shows that law‑enforcement focus on online scams is strengthening, which can help deter fraud and improve the chances of victims getting their money back.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Agra petrol pump used to launder Rs 2 crore in cyber fraud; 3 held",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/agra-petrol-pump-used-to-launder-rs-2-crore-in-cyber-fraud-3-held/articleshow/136829496.cms",
+      "publishedAt": "2026-12-17T17:26:40Z",
+      "take": "A petrol pump was used as a front to convert online fraud proceeds into cash, showing that everyday businesses can be exploited for money‑laundering schemes, which raises the risk of similar frauds affecting ordinary consumers and local merchants.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Retd Navy employee loses ₹30 lakh to digital arrest fraud",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/retd-navy-employee-loses-30-lakh-to-digital-arrest-fraud/articleshow/136828966.cms",
+      "publishedAt": "2026-12-17T17:08:09Z",
+      "take": "A retired Navy employee was duped into sending large sums after fraudsters pretended to be police officials and threatened arrest, highlighting how impersonation scams can cause significant financial loss, especially for older adults.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "70-year-old Vizagite duped of Rs 1.7 crore in digital arrest fraud",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/vijayawada/70-year-old-vizagite-duped-of-rs-1-7-crore-in-digital-arrest-fraud/articleshow/136828514.cms",
+      "publishedAt": "2026-12-17T16:51:30Z",
+      "take": "Elderly individuals are being targeted with impersonation scams that threaten arrest and demand money, leading to large financial losses.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    },
+    {
+      "headline": "Jamtara police arrest six for nationwide PNG, bank cyber fraud",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/jamtara-police-arrest-six-for-nationwide-png-bank-cyber-fraud/articleshow/136819469.cms",
+      "publishedAt": "2026-12-17T11:23:15Z",
+      "take": "Criminals posing as natural gas or bank representatives are defrauding residents across multiple states, showing how impersonation scams can lead to financial loss for ordinary people.",
+      "guide": {
+        "path": "/awareness/digital-arrest",
+        "title": "Digital Arrest — Prevention Is Protection",
+        "lang": "en"
+      }
+    }
+  ]
+}
